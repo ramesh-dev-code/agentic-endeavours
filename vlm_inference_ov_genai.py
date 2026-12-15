@@ -1,5 +1,7 @@
 # Runs inference with the optimized VLM model using openvino-genai on Intel platform
 # Install dependencies: pip install optimum[openvino] openvino-genai
+# optimum-cli export openvino --model google/medgemma-2-E4B-it --weight-format int8 --ratio 1.0 --group-size 128 --task image-text-to-text --trust-remote-code models/medgemma-2-e4b-it-ov-int8
+# optimum-cli export openvino --model google/medgemma-2-26B-A4B-it --weight-format int4 --ratio 1.0 --group-size 64 --task image-text-to-text --trust-remote-code models/medgemma-2-26b-a4b-it-ov-int4
 
 import openvino_genai as ov_genai
 import requests
