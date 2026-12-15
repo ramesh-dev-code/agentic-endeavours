@@ -1,4 +1,6 @@
 # Runs inference with the optimized VLM model using openvino-genai on Intel platform
+# Install dependencies: pip install optimum[openvino] openvino-genai
+
 import openvino_genai as ov_genai
 import requests
 from PIL import Image
